@@ -1,2 +1,10 @@
 node_modules
 .DS_Store
+.env
+.env.*
+!.env.example
+client_secret*.json
+*client_secret*.json
+*.pem
+*.key
+*credentials*.json
